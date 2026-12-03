@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "resources": [
+    {
+      "category": "document",
+      "url": "https://github.com/geanlen9-ui/isaac-resources/releases/download/b0001/isaac-resource-check.txt",
+      "sha256": "fd7455ea6e55b272451b3dc5215ef87e0961f7576771929ec56a93ec59c84e77",
+      "name": "共享资源连接测试.txt",
+      "version": "1.0",
+      "size": 255,
+      "description": "用于验证共享资源目录、镜像下载及文件完整性。",
+      "id": "connection-check"
+    }
+  ]
+}
